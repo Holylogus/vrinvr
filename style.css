@@ -48,3 +48,13 @@ article,form{padding:clamp(20px,4vw,34px);background:linear-gradient(145deg,#241
 .faq-shipping summary:focus-visible{outline-offset:3px}.faq-shipping[open]{border-color:#90678c}
 .shipping-content{padding:0 15px 14px}.shipping-content p{margin:0}.shipping-content .shipping-rates{margin:10px 0 0}
 @media(max-width:425px){.shipping-content{padding-inline:10px}.shipping-content .shipping-rates div{padding:10px;gap:8px}}
+
+/* Kiszállítási díjak gombja az ajánlatkérésnél */
+.contact-shipping{max-width:760px;margin:0 0 16px;border:0;background:transparent}
+.contact-shipping summary{display:inline-flex;align-items:center;gap:12px;max-width:100%;min-height:44px;padding:8px 14px;list-style:none;border:1px solid #6f5592;border-radius:12px;background:linear-gradient(115deg,#18334b,#342044);color:var(--cyan);font-weight:780;line-height:1.35}
+.contact-shipping summary::-webkit-details-marker{display:none}
+.contact-shipping summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(currentColor,currentColor) center/10px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 10px no-repeat;border:1px solid currentColor;border-radius:50%}
+.contact-shipping[open] summary::after{background:linear-gradient(currentColor,currentColor) center/10px 2px no-repeat}
+.contact-shipping summary:hover,.contact-shipping[open] summary{border-color:var(--cyan)}
+.contact-shipping .shipping-content{margin-top:10px;padding:14px;background:#19122b;border:1px solid var(--line);border-radius:11px}
+.contact-shipping .shipping-content .price-summary{margin-top:12px}
