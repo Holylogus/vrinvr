@@ -58,3 +58,18 @@ article,form{padding:clamp(20px,4vw,34px);background:linear-gradient(145deg,#241
 .contact-shipping summary:hover,.contact-shipping[open] summary{border-color:var(--cyan)}
 .contact-shipping .shipping-content{margin-top:10px;padding:14px;background:#19122b;border:1px solid var(--line);border-radius:11px}
 .contact-shipping .shipping-content .price-summary{margin-top:12px}
+
+/* Native mobile disclosure; desktop navigation is unchanged. */
+.mobile-menu{display:none}
+@media(max-width:680px){
+  header .bar{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px}
+  header .bar .desktop-nav{display:none}
+  .mobile-menu{display:block}
+  .mobile-menu summary{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid #663a75;border-radius:10px;background:#1a142c;color:var(--cyan);font-size:.92rem;font-weight:690;cursor:pointer;list-style:none}
+  .mobile-menu summary::-webkit-details-marker{display:none}
+  .mobile-menu[open] summary{background:#25203a}
+  .mobile-menu summary:focus-visible,.mobile-menu nav a:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+  header .bar .mobile-menu nav{position:absolute;z-index:20;top:calc(100% + 4px);right:0;display:grid;width:min(100%,22rem);max-height:calc(100vh - 90px);overflow-y:auto;gap:3px;padding:8px;border:1px solid #663a75;border-radius:12px;background:#141026;box-shadow:0 12px 30px #0008}
+  header .bar .mobile-menu:not([open]) nav{display:none}
+  .mobile-menu nav a{display:flex;align-items:center;min-height:44px;padding:8px 12px}
+}
